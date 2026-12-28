@@ -1,0 +1,9 @@
+name = "teleport"
+main = "src/index.js"
+compatibility_date = "2026-12-28"
+
+# Create a KV namespace and replace the placeholder ID below:
+# npx wrangler kv namespace create TELEPORT_LINKS
+[[kv_namespaces]]
+binding = "TELEPORT_LINKS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
